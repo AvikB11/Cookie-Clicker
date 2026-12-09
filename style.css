@@ -1,0 +1,71 @@
+/* Makes the page fit the screen and stops text from turning blue when clicked fast */
+html, body {
+    height: 100vh;
+    margin: 0;
+    scrollbar-width: none;
+    user-select: none;
+}
+
+/* Sets the dark background, white text, and puts everything in the middle */
+body {
+    background-color: #0f1220;
+    color: #eff4ff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Makes "Count : 0" big, bold, and on one line */
+p{
+    font-size: 80px;
+    font-weight: 900;
+    margin: 0;
+}
+
+/* Shows a hand cursor when pointing at the cookie or buttons */
+img, .buttons {
+    cursor: pointer;
+}
+
+/* Sets the cookie size and smooth movement */
+img {
+    width: 320px;
+    transition: transform 0.08s ease;
+}
+
+/* Makes the cookie shrink and tilt slightly when clicked */
+img:active {
+    transform: scale(0.92) rotate(-2deg);
+}
+
+/* Lines up the buttons side by side */
+#btnContainer {
+    display: flex;
+    gap: 12px;
+}
+
+/* Colors, size, and rounded corners for the buttons */
+.buttons {
+    padding: 10px 22px;
+    font-size: 1.5em;
+    background-color: #0f1330;
+    color: #eff4ff;
+    border: 1px solid #232a4a;
+    border-radius: 16px;
+    transition: all 0.2s ease;
+}
+
+/* Lights up the button and makes it slightly bigger when the mouse hovers over it */
+.buttons:hover {
+    border-color: #747789;
+    background-color: #171d45;
+    transform: scale(1.03);
+}
+
+/* Pushes the button down slightly when clicked */
+.buttons:active {
+    transform: scale(0.97);
+}
